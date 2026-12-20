@@ -1,2 +1,2 @@
 # MelodyGenerator
-Created a random note generator that produces a music file that plays!
+A Python program that randomly generates musical melodies and converts them into WAV audio files.
